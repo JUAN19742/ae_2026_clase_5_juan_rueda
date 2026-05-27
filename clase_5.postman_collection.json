@@ -1,0 +1,110 @@
+{
+  "info": {
+    "_postman_id": "afb1653a-7f7e-42d5-9965-3b39819d1b95",
+    "name": "clase_5",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55055810"
+  },
+  "item": [
+    {
+      "name": "Hola Mundo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8989/api/hello",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8989",
+          "path": [
+            "api",
+            "hello"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Hello World Object",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8989/api/hello-object",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8989",
+          "path": [
+            "api",
+            "hello-object"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Request INFO",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8989/api/info",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8989",
+          "path": [
+            "api",
+            "info"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Request WARN",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8989/api/warn",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8989",
+          "path": [
+            "api",
+            "warn"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Request ERROR",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8989/api/error",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8989",
+          "path": [
+            "api",
+            "error"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
